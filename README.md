@@ -16,7 +16,7 @@ Full-stack OSINT console: a React dashboard backed by Express, SQLite, and plugg
 
 ## Prerequisites
 
-- Node.js 20+ recommended
+- Node.js 24 (see `.nvmrc`)
 - npm
 
 ## Environment
@@ -79,7 +79,7 @@ Open [http://localhost:3000](http://localhost:3000) (or your `PORT`).
 
 ```bash
 npm run build
-NODE_ENV=production npx tsx server.ts
+npm start
 ```
 
 The server reads `dist/` for static assets when `NODE_ENV=production`. Ensure `GEMINI_API_KEY` and adapter keys are present in the environment for that process.
@@ -90,6 +90,7 @@ The server reads `dist/` for static assets when `NODE_ENV=production`. Ensure `G
 |--------|-------------|
 | `npm run dev` | Express + Vite middleware (single process) |
 | `npm run build` | Vite client build to `dist/` |
+| `npm start` | Serve the API and the built client (run `npm run build` first) |
 | `npm run preview` | Vite preview (client only; use `dev` for full stack) |
 | `npm run lint` | Typecheck (`tsc --noEmit`) |
 
